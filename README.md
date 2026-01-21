@@ -32,20 +32,6 @@
 
 ---
 
-### 📱 Mobil Görünüm
-
-<table>
-<tr>
-<td width="50%">
-
-![Mobile Header](screenshots/header_mobile.png)
-*Responsive header - Hamburger menu*
-
-</td>
-<td width="50%">
-
-![Mobile Footer](screenshots/footer_mobile.png)
-*Responsive footer tasarımı*
 
 </td>
 </tr>
