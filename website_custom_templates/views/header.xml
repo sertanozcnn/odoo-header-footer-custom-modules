@@ -38,11 +38,11 @@
                         <!-- Sağ: Telefon ve WhatsApp -->
                         <div class="col-auto">
                             <div class="oe_structure o_editable topbar-contact">
-                                <a href="tel:+902122797225" class="contact-item">
+                                <a href="tel:+901234567890" class="contact-item">
                                     <i class="fa fa-phone"></i>
-                                    <span>0(212) 279 7225</span>
+                                    <span>+90 123 456 78 90</span>
                                 </a>
-                                <a href="https://wa.me/905551234567" target="_blank" class="contact-item whatsapp-btn">
+                                <a href="https://wa.me/901234567890" target="_blank" class="contact-item whatsapp-btn">
                                     <i class="fa fa-whatsapp"></i>
                                     <span>WhatsApp</span>
                                 </a>
@@ -224,10 +224,10 @@
                         </ul>
                         
                         <div class="mobile-footer-info oe_structure o_editable">
-                            <a href="tel:+902122797225" class="mobile-contact-link">
-                                <i class="fa fa-phone"></i> 0(212) 279 7225
+                            <a href="tel:+901234567890" class="mobile-contact-link">
+                                <i class="fa fa-phone"></i> +90 123 456 78 90
                             </a>
-                            <a href="https://wa.me/905551234567" class="mobile-whatsapp-link">
+                            <a href="https://wa.me/901234567890" class="mobile-whatsapp-link">
                                 <i class="fa fa-whatsapp"></i> WhatsApp ile Ulaşın
                             </a>
                         </div>

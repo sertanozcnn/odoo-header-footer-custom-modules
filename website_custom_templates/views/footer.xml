@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
     
-    <!-- TAMAMEN ÖZEL FOOTER - TaktikOL Tasarımı -->
+    <!-- CUSTOM FOOTER - Modern Design -->
     <template id="custom_footer" inherit_id="website.layout" name="Custom Footer" active="False" customize_show="True">
         <xpath expr="//footer" position="replace">
             <footer class="o_footer_custom bg-black text-white">
@@ -23,7 +23,7 @@
                                 
                                 <!-- Şirket Ünvanı -->
                                 <div class="o_footer_company_name oe_structure o_editable mb-3">
-                                    <h6 class="text-white mb-2 fw-bold">Medicom Bilişim Medya Eğt. ve İnt. Hiz. Paz. San. ve Tic. Ltd.</h6>
+                                    <h6 class="text-white mb-2 fw-bold">Your Company Name Ltd.</h6>
                                 </div>
                                 
                                 <!-- Şirket Açıklaması -->
@@ -83,15 +83,15 @@
                                     <ul class="list-unstyled o_footer_contact">
                                         <li class="mb-3 d-flex align-items-start">
                                             <i class="fa fa-map-marker text-muted me-3 mt-1 flex-shrink-0"/>
-                                            <span class="text-muted">Perpa Ticaret Merkezi B Blok Kat:12 No:2134 Şişli / İstanbul</span>
+                                            <span class="text-muted">Your Address Here, City / Country</span>
                                         </li>
                                         <li class="mb-3 d-flex align-items-center">
                                             <i class="fa fa-phone text-muted me-3 flex-shrink-0"/>
-                                            <a href="tel:+902126525796" class="text-muted text-decoration-none">0 552 652 57 96</a>
+                                            <a href="tel:+901234567890" class="text-muted text-decoration-none">+90 123 456 78 90</a>
                                         </li>
                                         <li class="mb-3 d-flex align-items-center">
                                             <i class="fa fa-envelope text-muted me-3 flex-shrink-0"/>
-                                            <a href="mailto:siparis@taktikol.com" class="text-muted text-decoration-none">siparis@taktikol.com</a>
+                                            <a href="mailto:info@example.com" class="text-muted text-decoration-none">info@example.com</a>
                                         </li>
                                     </ul>
                                 </div>
@@ -111,7 +111,7 @@
                             <div class="col-md-12 text-center">
                                 <div class="oe_structure o_editable">
                                     <p class="text-muted mb-0 small">
-                                        Taktikol © 2025 - Tüm Hakları Saklıdır.
+                                        Your Company © 2025 - All Rights Reserved.
                                     </p>
                                 </div>
                             </div>
